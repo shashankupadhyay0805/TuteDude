@@ -12,5 +12,6 @@
   },
   "devDependencies": {
     "concurrently": "^9.2.1"
-  }
+  },
+  "packageManager": "npm@11.3.0"
 }
